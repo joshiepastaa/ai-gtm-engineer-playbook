@@ -1,28 +1,14 @@
-# ai-gtm-engineer-playbook
+# ai-gtm
 
-Experimenting GTM playbooks and agentic workflows.
+A build-in-public GTM diary. I'm learning go-to-market by doing it, and logging what worked and what didn't.
 
-Public playbook and track record for AI workflows.
+## How it works
+- `entries/` holds dated diary entries, one file per entry, named `YYYY-MM-DD-topic.md`.
+- `skills/` holds reusable GTM skills. Each one has the same four sections: What it does, When to use it, Steps, Example.
 
-## Skill areas
-
-- [GTM engineering](gtm-engineering/README.md)
-- [Outbound](outbound/README.md)
-- [Copywriting](copywriting/README.md)
-
-## How entries are logged
-
-Each workflow that ships gets one dated entry in [build-log](build-log/README.md):
-
-- Problem
-- Workflow and tools
-- Result
-- Learnings
-
-Start from [templates/workflow-entry.md](templates/workflow-entry.md).
-
-## Now building
-
-- [ ] First GTM engineering workflow
-- [ ] First outbound workflow
-- [ ] First copywriting workflow
+## Skills
+1. [Socials](skills/socials.md): posting cadence and engagement
+2. [Outbound](skills/outbound.md): Clay enrichment, scoring, sequenced outreach
+3. [Inbound](skills/inbound.md): content and SEO capture
+4. [Retention](skills/retention.md): onboarding and reactivation
+5. [RevOps](skills/revops.md): pipeline metrics and attribution
